@@ -34,6 +34,11 @@
   - [Remember the Titans](https://youtu.be/vVOqoh43L8c) People say that it can't work, black and white. Here, we make it work every day. We have our disagreements, of course, but before we reach for hate, always, always, we remember the Titans.
 - The Greatest Game Ever Played [IMDb](https://www.imdb.com/title/tt0388980/) [Wikipedia](https://en.wikipedia.org/wiki/The_Greatest_Game_Ever_Played)
   - [Ending Scene](https://www.youtube.com/watch?v=13ylVfXVHLo) Throughout the movie, the protagonist's father expresses severe discontent with his son playing golf. However, this does not stop Francis Ouimet from participating in the U.S. Open as an amateur. Most of the movie shows the games that Francis played in the U.S. Open and how he competed against top players at that time like the British golf champions Harry Vardon and Ted Ray. After a compelling tie-breaker at the end, Francis wins the U.S. Open and is the first amateur to do so. He is lifted into the air by the crowd to celebrate his success and people pass around his hat to give him tips. While Francis is happy with his success, he does not accept anyone's tip and suggests that they tip his caddie (Eddie Lowery). However, he does accept only one note as a tip, and it is shown to be his father, who has tears in his eyes due to joy.
+- Dead Poets Society [IMDb](https://www.imdb.com/title/tt0097165/) [Wikipedia](https://en.wikipedia.org/wiki/Dead_Poets_Society)
+  - [Mr. Keating's First Lesson](https://www.youtube.com/watch?v=vi0Lbjs5ECI) If you listen real close, you can hear them whisper their legacy to you: Carpe diem. Seize the day boys; make your lives extraordinary.
+- Hidden Figures [IMDb](https://www.imdb.com/title/tt4846340/) [Wikipedia](https://en.wikipedia.org/wiki/Hidden_Figures)
+  - [The Courtroom Scene](https://www.youtube.com/watch?v=EvQrRTvOsL8) The film's most recurring themes are racism and misogyny. In the courtroom scene, Mary Jackson(played by Janelle Monae), fights for permission to attend classes at the all-white Hampton high school to achieve her dream of becoming NASA's first Black female engineer. Her impassioned speech to the judge highlights the historical significance of the case: "Your Honor, out of all the cases you gon' hear today, which one is gonna matter a hundred years from now? Which one is gonna make you the first?"
+  
 
 ## Posts
 

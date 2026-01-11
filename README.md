@@ -48,9 +48,9 @@
 ## Quotes
 
 - Nikola Tesla
-  - If you want to find the secrets of the universe, think in terms of energy, frequency and vibration. <br> ![](https://www.azquotes.com/vangogh-image-quotes/43/76/Quotation-Nikola-Tesla-If-you-want-to-find-the-secrets-of-the-universe-43-76-81.jpg)
+  - If you want to find the secrets of the universe, think in terms of energy, frequency and vibration. <br> ![](images/quotes/Quotation-Nikola-Tesla-If-you-want-to-find-the-secrets-of-the-universe-43-76-81.jpg)
 - Michael Jordan
-  - I've missed more than 9000 shots in my career. I've lost almost 300 games. 26 times, I've been trusted to take the game winning shot and missed. I've failed over and over and over again in my life. And that is why I succeed. <br> ![](https://www.azquotes.com/picture-quotes/quote-i-ve-missed-more-than-9000-shots-in-my-career-i-ve-lost-almost-300-games-26-times-i-michael-jordan-15-6-0618.jpg)
+  - I've missed more than 9000 shots in my career. I've lost almost 300 games. 26 times, I've been trusted to take the game winning shot and missed. I've failed over and over and over again in my life. And that is why I succeed. <br> ![](images/quotes/quote-i-ve-missed-more-than-9000-shots-in-my-career-i-ve-lost-almost-300-games-26-times-i-michael-jordan-15-6-0618.jpg)
 - Thomas Alva Edison
   - I have not failed. I've just found 10,000 ways that won't work. <br> ![](https://addicted2success.com/wp-content/uploads/2016/01/Thomas-Edison1.jpg)
 - Will Smith
@@ -70,19 +70,19 @@
 - Sadhguru
   - If you resist change, you resist life. <br> ![](https://www.quotes.pics/i/quotes-pictures/10/246-sadhguru-resisting-change-change-ah.jpg)
 - Osho
-  - You feel good, you feel bad, and these feelings are bubbling from your own unconsciousness, from your own past. Nobody is responsible except you. Nobody can make you angry, and nobody can make you happy. <br> ![](https://3.bp.blogspot.com/--ron0U6trh8/VicxLAdWDxI/AAAAAAAAbOw/yuHzh9l1ruY/s1600/DailythoughtFeelgoodbad.png)
+  - You feel good, you feel bad, and these feelings are bubbling from your own unconsciousness, from your own past. Nobody is responsible except you. Nobody can make you angry, and nobody can make you happy. <br> ![](images/quotes/DailythoughtFeelgoodbad.png)
 - Mark Cuban
   - Work like there is someone working 24 hours a day to take it all away from you! <br> ![](https://succeedfeed.com/wp-content/uploads/2016/12/mark-cuban-quote-work-like-24.jpg)
 - William Shakespeare
-  - It is not in the stars to hold our destiny but in ourselves <br> ![](http://www.maxioms.com/uploads/quotes/r/p_1476293146_28156.jpg)
+  - It is not in the stars to hold our destiny but in ourselves <br> ![](images/quotes/p_1476293146_28156.jpg)
 - Mahatma Gandhi
-  - Strength does not come from winning. Your struggles develop your strengths. When you go through hardships and decide not to surrender, that is strength. <br> ![](https://i.ytimg.com/vi/aq2XqaPqQuE/maxresdefault.jpg)
+  - Strength does not come from winning. Your struggles develop your strengths. When you go through hardships and decide not to surrender, that is strength. <br> ![](images/quotes/maxresdefault.jpg)
 - Albert Einstein
   - Learn from yesterday, live for today, hope for tomorrow. The important thing is not to stop questioning. <br> ![](https://www.azquotes.com/picture-quotes/quote-learn-from-yesterday-live-for-today-hope-for-tomorrow-the-important-thing-is-not-to-albert-einstein-8-72-83.jpg)
 - Marilyn Monroe
   - I'm selfish, impatient and a little insecure. I make mistakes, I am out of control and, at times, hard to handle. But if you can't handle me at my worst, then you sure as hell don't deserve me at my best. <br> ![](https://images.gr-assets.com/quotes/1511992603p8/8630.jpg)
 - Keanu Reeves
-  - You have to change your life if you're not happy, and wake up if things aren't going the way you want. <br> ![](https://www.azquotes.com/vangogh-image-quotes/85/92/Quotation-Keanu-Reeves-You-have-to-change-your-life-if-you-re-not-85-92-94.jpg)
+  - You have to change your life if you're not happy, and wake up if things aren't going the way you want. <br> ![](images/quotes/Quotation-Keanu-Reeves-You-have-to-change-your-life-if-you-re-not-85-92-94.jpg)
 - Muhammad Ali
   - I hated every minute of training, but I said, ‘Don’t quit. Suffer now and live the rest of your life a champion. <br> ![](https://www.fearlessmotivation.com/wp-content/uploads/2017/08/ali-athlete-quotes-1024x536.jpg)
 - Mahatma Gandhi
@@ -98,7 +98,7 @@
 - William Shakespeare
   - No legacy is so rich as honesty. <br> ![](https://www.azquotes.com/picture-quotes/quote-no-legacy-is-so-rich-as-honesty-william-shakespeare-26-72-72.jpg)
 - Jürgen Klopp
-  - I lost the last six finals I was in. They were hardly the best days of my life, but they didn't make me a broken person. For me, life is about trying again and again. <br> ![](https://pbs.twimg.com/media/D8NkGYHXkAApBgg.jpg)
+  - I lost the last six finals I was in. They were hardly the best days of my life, but they didn't make me a broken person. For me, life is about trying again and again. <br> ![](images/quotes/D8NkGYHXkAApBgg.jpg)
 - Bruce Lee
   - Empty your mind, be formless, shapeless — like water. Now you put water in a cup, it becomes the cup; You put water into a bottle it becomes the bottle; You put it in a teapot it becomes the teapot. Now water can flow or it can crash. Be water, my friend. <br> ![](https://themindsjournal.com/wp-content/uploads/2020/11/Empty-your-mind-be-formless-shapeless-like-water-1.jpg)
 - Socrates
@@ -110,7 +110,7 @@
 - David Goggins
   - Most people who are criticizing and judging haven't even tried what you failed at. <br> ![](https://succedict.com/wp-content/uploads/2020/06/david-goggins-quotes-2-1024x683.jpg?ezimgfmt=ng:webp/ngcb2)
 - Jimmy Dean
-  - I can’t change the direction of the wind, but I can adjust my sails to always reach my destination. <br> ![](http://www.power-living.com/blog/wp-content/uploads/2014/10/JimmyDeanSailcflatJ.jpg)
+  - I can’t change the direction of the wind, but I can adjust my sails to always reach my destination. <br> ![](images/quotes/JimmyDeanSailcflatJ.jpg)
 - Akshata Gunapache
   - Some stranger somewhere still remembers you because you were kind to them when no one else was. Be kind and spread love. <br> ![]()
 - Ecclesiastes 9:10
@@ -118,7 +118,7 @@
 - Stephen King
   - The scariest moment is always right before you start. <br> ![](https://www.azquotes.com/picture-quotes/quote-the-scariest-moment-is-always-just-before-you-start-stephen-king-35-71-97.jpg)
 - Steve Jobs
-  - Your time is limited. Don't waste it living someone else's life. <br> ![](https://fossbytes.com/wp-content/uploads/2017/02/steve.png)
+  - Your time is limited. Don't waste it living someone else's life. <br> ![](images/quotes/steve.png)
 - Hellen Keller
   - Life is either a daring adventure, or nothing at all. <br> ![](https://www.azquotes.com/picture-quotes/quote-life-is-a-daring-adventure-or-nothing-helen-keller-53-8-0856.jpg)
 - Winston Churchill
@@ -158,7 +158,7 @@
 - Epictetus
   - First say to yourself what you would be; and then do what you have to do. <br> ![](https://www.azquotes.com/picture-quotes/quote-first-say-to-yourself-what-you-would-be-and-then-do-what-you-have-to-do-epictetus-9-2-0289.jpg)
 - Dwayne Johnson
-  - Success isn't always about greatness. It's about consistency. Consistent hard work leads to success. Greatness will come. <br> ![](https://www.projectmanager.com/wp-content/uploads/2018/10/Consistency_Johnson.jpg)
+  - Success isn't always about greatness. It's about consistency. Consistent hard work leads to success. Greatness will come. <br> ![](images/quotes/Consistency_Johnson.jpg)
 - Wayne Gretzky
   - You miss 100 percent of the shots you don't take. <br> ![](https://www.azquotes.com/picture-quotes/quote-you-miss-100-of-the-shots-you-don-t-take-wayne-gretzky-11-73-09.jpg)
 - Robert Downey Junior
